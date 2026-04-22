@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevenção de comportamentos</title>
+</head>
+<body>
+
+    <h1 id="titulo">Título Padrão</h1>
+    <input type="text" id="campo-texto" value="Exemplo">
+    <input type="text" id="campo-texto2" value="NAN">
+
+    <div> Conteúdo da Div </div>
+    <div> Conteúdo da Div 2</div>
+    <div class="classe 3"> Conteúdo da Div 3</div>
+    <div class="classe 3"> Nova Div 3</div>
+
+    <script>
+        // Buscando elementos por id
+        const titulo = document.getElementById('titulo');
+        console.log(titulo.textContent);
+
+        const campoTexto = document.getElementById('campo-texto');
+        console.log(campoTexto.value);
+
+        const campotexto2 = document.getElementById('campo-texto2');
+        campotexto2.value = 'Texto alterado'; 
+
+        // Buscando elementos por querySelector
+        const div = document.querySelector('div');
+        console.log(div.textContent);
+
+        div.innerHTML = '<h2>Novo conteúdo da div</h2>';
+        div.style.background = 'red'
+
+        const divs = document.querySelectorAll('div'); //Gera um array de elementos
+        console.log(divs);
+
+        const div3 = document.getElementsByClassName('classe 3');
+        console.log(div3);
+
+        const divTag = document.getElementsByTagName('div'); //Gera uma coleção de elementos html
+        console.log(divTag);
+
+    </script>
+
+
+</body>
+</html>
